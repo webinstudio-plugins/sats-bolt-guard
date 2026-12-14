@@ -1,0 +1,26 @@
+# UNCOMPILED MILESTONE-1 BLUEPRINT (rustc/cargo not installed on build host 2026-12-14)
+# See ../sdk/ for the 100% locally compiled & verified zero-dependency TypeScript implementation.
+
+[package]
+name = "sats-bolt-guard"
+version = "0.1.0-spec"
+edition = "2021"
+license = "MIT"
+authors = ["Juhan Lee <webinstudio> (WebinStudio, Republic of Korea)"]
+description = "Milestone-1 no_std Rust blueprint for zero-dependency BIP-173/350, BIP-21, BOLT11, BIP-174 PSBT, and L402 security validation."
+repository = "https://github.com/<webinstudio-handle>/sats-bolt-guard"
+keywords = ["bitcoin", "lightning", "bolt11", "psbt", "l402"]
+categories = ["cryptography::cryptocurrencies", "no-std", "parsing"]
+
+[features]
+default = ["std"]
+std = []
+alloc = []
+
+[dependencies]
+# Zero external runtime dependencies in core parser blueprint; optional cross-check dev-deps in M1:
+
+[dev-dependencies]
+# Milestone 1 differential fuzzing against reference Bitcoin/Lightning crates:
+# bitcoin = "0.32"
+# lightning-invoice = "0.32"

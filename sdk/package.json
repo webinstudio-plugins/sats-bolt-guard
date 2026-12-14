@@ -1,0 +1,55 @@
+{
+  "name": "@webinstudio/sats-bolt-guard",
+  "version": "0.1.0",
+  "description": "Zero-dependency strict BIP-173/350, BIP-21, BOLT11, BIP-174 PSBT security parser, 10,000-vector differential fuzzer, and spend-capped L402 payment firewall for Bitcoin & Lightning.",
+  "license": "MIT",
+  "author": "WebinStudio (Juhan Lee, Republic of Korea)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "sats-bolt-guard": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run --minWorkers=1 --maxWorkers=2",
+    "fuzz": "node dist/fuzzer.js",
+    "cli": "node dist/cli.js"
+  },
+  "keywords": [
+    "bitcoin",
+    "lightning",
+    "bolt11",
+    "bip21",
+    "bip173",
+    "bip174",
+    "bip350",
+    "psbt",
+    "l402",
+    "security",
+    "fuzzer",
+    "taproot",
+    "segwit"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
